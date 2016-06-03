@@ -1,14 +1,13 @@
 Welcome to the NodeMVC wiki!
 
-`import {BaseModel} from './BaseModel';
-import {PersonValidator} from '../validators/personValidator'
-import {MVC} from "../MVC";
-export class Person extends BaseModel{
-        
-        
+    import {BaseModel} from "./BaseModel";`
+    import {PersonValidator} from "../validators/personValidator"`
+    import {MVC} from "../MVC";`
+
+    export class Person extends BaseModel {
         @MVC.Required("Please provide a valid first name",PersonValidator.NameValidation)
         public name:string;
-
+        
         @MVC.Required("Please provide a valid surname",PersonValidator.SurNameValidation)
         public surname:string;
         
