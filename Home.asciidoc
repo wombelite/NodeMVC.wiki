@@ -1,3 +1,12 @@
+Built using Typescript, Node and Express  this is a take on Microsoft's .Net MVC framework
+
+I put it together as an exercise to learn about the aforementioned,
+
+in a nutshell, 
+
+
+
+
 Welcome to the NodeMVC wiki!
 
     import {BaseModel} from "./BaseModel";`
